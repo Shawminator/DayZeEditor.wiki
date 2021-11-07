@@ -11,4 +11,4 @@ Here we have 3 Options when Setting up a project
 2.Using exisitng Mission files(Exmaple the mpmissions files supplied by Expansion)
 3.Get from FTP (this conects to your live/test server using the ftp login and puuls down the files needed to create a clone project)
 
-**# Blank Project**
+# **Blank Project**
