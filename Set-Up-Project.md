@@ -14,11 +14,15 @@ Here we have 3 Options when Setting up a project
 # **Blank Project**
 
 -The project name is the textbox to enter what you want to call your project, in this example i will use TestProject
+
 -The Select project folder is where you want the project folder to be saved, usually i create a folder within my c drive called dayzProjects, you can select this by press the plus button to the side of the textbox
+
 -Setup Type, we seelct blank for this example
--Profile Name, This we use to setup the profile folder, i use GTX HOsting and there default profile is Called "SC" so i will use thi.
+-Profile Name, This we use to setup the profile folder, i use GTX HOsting and there default profile is Called "SC" so i will use this.
+
 -Exact name of mission, this is where you put the name of the mission you are panning to work on, in this case i will put "Expansion.ChernarusPlus"
 
 <a href="https://freeimage.host/i/51DOtj"><img src="https://iili.io/51DOtj.md.png" alt="51DOtj.md.png" border="0"></a>
 
-Click Create project and thwe project will be created, you will be prompted to close the editor and set up the mission files and profile before trying to load this new project.
+Click Create project and thwe project will be created, 
+You will be prompted to close the editor and set up the mission files and profile before trying to load this new project.
