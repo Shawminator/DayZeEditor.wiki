@@ -1,11 +1,11 @@
-# **DOWNLOAD**
+# **Download**
 Please join the following Discord link to access the download links, seelct the dayZeEditor role at the welcom page
 
 [Discord Invite](https://discord.gg/tCR6UKvbFD)
 
 Once joined Make sure to download the Setup Exe and all update/hotfixes from within the download-latest-version channel
 
-# **INSTALL**
+# **Install**
 
 Install the setup.exe and let it do its things.
 Please Note:-  As this has now its own directory within Program Files (x86) you need to do one o the following two things
