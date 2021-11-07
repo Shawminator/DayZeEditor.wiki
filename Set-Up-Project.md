@@ -19,4 +19,4 @@ Here we have 3 Options when Setting up a project
 -Profile Name, This we use to setup the profile folder, i use GTX HOsting and there default profile is Called "SC" so i will use thi.
 -Exact name of mission, this is where you put the name of the mission you are panning to work on, in this case i will put "Expansion.ChernarusPlus"
 
-<a href="https://ibb.co/F4Dct0w"><img src="https://i.ibb.co/F4Dct0w/2.png" alt="2" border="0"></a>
+<a href="https://freeimage.host/i/51DOtj"><img src="https://iili.io/51DOtj.md.png" alt="51DOtj.md.png" border="0"></a>
