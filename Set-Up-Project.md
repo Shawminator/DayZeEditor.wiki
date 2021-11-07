@@ -26,3 +26,7 @@ Here we have 3 Options when Setting up a project
 
 Click Create project and the project will be created, 
 You will be prompted to close the editor and set up the mission files and profile before trying to load this new project.
+
+if adding expansion setting files, create a folder within your profile folder called "ExpansionMod" and pasted the 6 folder from the settings download into this folder.
+
+Copy all mission files into the projectfodler/mpmissions/missionname folder, this is where the project gets the types, economy core, contanimated areas etc... from.
