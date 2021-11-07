@@ -24,5 +24,5 @@ Here we have 3 Options when Setting up a project
 
 <a href="https://freeimage.host/i/51DOtj"><img src="https://iili.io/51DOtj.md.png" alt="51DOtj.md.png" border="0"></a>
 
-Click Create project and thwe project will be created, 
+Click Create project and the project will be created, 
 You will be prompted to close the editor and set up the mission files and profile before trying to load this new project.
