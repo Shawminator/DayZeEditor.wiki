@@ -20,3 +20,5 @@ Here we have 3 Options when Setting up a project
 -Exact name of mission, this is where you put the name of the mission you are panning to work on, in this case i will put "Expansion.ChernarusPlus"
 
 <a href="https://freeimage.host/i/51DOtj"><img src="https://iili.io/51DOtj.md.png" alt="51DOtj.md.png" border="0"></a>
+
+Click Create project and thwe project will be created, you will be prompted to close the editor and set up the mission files and profile before trying to load this new project.
