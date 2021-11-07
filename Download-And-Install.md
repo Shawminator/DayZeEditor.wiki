@@ -5,7 +5,7 @@ Please join the following Discord link to access the download links, seelct the 
 
 Once joined Make sure to download the Setup Exe and all update/hotfixes from within the download-latest-version channel
 
-# **Install**
+# **INSTALL**
 
 Install the setup.exe and let it do its things.
 Please Note:-  As this has now its own directory within Program Files (x86) you need to do one o the following two things
