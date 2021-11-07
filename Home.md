@@ -5,3 +5,4 @@ This Way u can see what cahnges to you make to the files and see how it effects 
 
 
 **Table Of Contents**
+    1. [Donwload and Install](https://github.com/Shawminator/dayzlootmanager/wiki/Download-And-Install)
