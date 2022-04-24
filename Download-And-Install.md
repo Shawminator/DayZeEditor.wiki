@@ -1,6 +1,6 @@
 # **Download**
 Please join the following Discord link to access the download links, seelct the dayZeEditor role at the welcom page
-
+[Download](https://github.com/Shawminator/DayZeEditor/releases)
 [Discord Invite](https://discord.gg/tCR6UKvbFD)
 
 Once joined Make sure to download the Setup Exe and all update/hotfixes from within the download-latest-version channel
