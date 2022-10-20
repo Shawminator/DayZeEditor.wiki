@@ -24,13 +24,15 @@ Here we have 3 Options when Setting up a project
 
 <a href="https://freeimage.host/i/51DOtj"><img src="https://iili.io/51DOtj.md.png" alt="51DOtj.md.png" border="0"></a>
 
-Click Create project and the project will be created, 
+Click Create project and the project will be created with the appropriate older structure, bear in mind that these folders will be empty. 
 You will be prompted to close the editor and set up the mission files and profile before trying to load this new project.
 
-if adding expansion setting files, create a folder within your profile folder called "ExpansionMod" and pasted the 6 folder from the settings download into this folder.
+Copy all mission files into the projectfodler/mpmissions/Expansion.ChernarusPlus folder, this is where the project gets the types, economy core, contanimated areas etc... from.
 
-Copy all mission files into the projectfodler/mpmissions/missionname folder, this is where the project gets the types, economy core, contanimated areas etc... from.
+for ease it best to copy all folders/files from your servers profile folder to the project project folder as well( it will be the SC folder in this case.
+To save time you can ignore copying over any logs.
 
-Once all files are set up your project is now ready to use.
+Once the files are copied accross we have files to tweak to allow the editor to run.
+Jump to that section from here.
 
 # **Exisitng Mission files**
