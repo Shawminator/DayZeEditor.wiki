@@ -7,5 +7,4 @@ This Way u can see what changes to you make to the files and see how it effects 
 **Table Of Contents**
 
    1. [Download and Install](https://github.com/Shawminator/dayzlootmanager/wiki/Download-And-Install)
-   2. [Expansion files](https://github.com/Shawminator/dayzlootmanager/wiki/Expnansion-Files)
-   3. [Set up first Project](https://github.com/Shawminator/dayzlootmanager/wiki/Set-Up-Project)
+   2. [Set up first Project](https://github.com/Shawminator/dayzlootmanager/wiki/Set-Up-Project)
