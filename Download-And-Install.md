@@ -8,4 +8,4 @@ you can download the zip file from here, selected the file called DayZeEditor_Vx
 
 Once downloaded extract the zip file and store it in a folder of your choice. I have saved mine in E:\\DayZ Stuff\DayZeEditor.
 
-To Start the program simply double click on the 
+To Start the program simply double click on the dayZeEditor.exe file within the folder you have just extracted.
