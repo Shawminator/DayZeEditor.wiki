@@ -1,7 +1,7 @@
 Welcome to the DayZeEditor wiki!
 
-The DayZeEditor is designed to work as a full project almost like a clone of yourlive/test server in dayz.
-This Way u can see what cahnges to you make to the files and see how it effects certains things such as the loot tables or in the case of expansion setting up the market files or settings files without having to edit jsons manually. some other some managers have been added to make setting up things a bit easier as well, and more will be added as we go on.
+The DayZeEditor is designed to work as a full project almost like a clone of your live/test server in dayz.
+This Way u can see what changes to you make to the files and see how it effects certains things such as the loot tables or in the case of expansion setting up the market files or settings files without having to edit jsons manually. some other some managers have been added to make setting up things a bit easier as well, and more will be added as we go on.
 
 
 **Table Of Contents**
