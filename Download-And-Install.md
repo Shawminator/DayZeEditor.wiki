@@ -10,5 +10,4 @@ Once downloaded extract the zip file and store it in a folder of your choice. I 
 
 To Start the program simply double click on the dayZeEditor.exe file within the folder you have just extracted.
 
-Once the app open you can now move onto setting up your first project
-[Set up first Project](https://github.com/Shawminator/dayzlootmanager/wiki/Set-Up-Project)
+[Once the app open you can now move onto setting up your first project](https://github.com/Shawminator/dayzlootmanager/wiki/Set-Up-Project)
