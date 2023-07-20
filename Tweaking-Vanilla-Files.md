@@ -7,7 +7,7 @@ so for example:-
 so you either have to remove the comment entirley(which in any case the editor doesnt save back comments anyway)
 or just remove the - within the comments.
 
-These may show up various of the mpmission xml files so just have a quick check over them with notepad++ and remove them.
+These may show up in various mpmission xml files so just have a quick check over them with notepad++ and remove them.
 
 The next issue is that in the contaminatedzones.json there is a value which equals true this need to be changed 1.
 
