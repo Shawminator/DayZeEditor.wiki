@@ -18,6 +18,7 @@ Here we have 3 Options when Setting up a project
 -**Select project folder** This is where you want the project folder to be saved, usually I create a folder within my c drive called dayzProjects, you can select this by press the plus button to the side of the textbox
 
 -**Setup Type**, we select blank for this example
+
 -**Profile Name**, This we use to setup the profile folder, I use Omega Manager in which the profile folder is called profiles. for this example i will use GTX Hosting and there default profile is Called "SC". the profiles folder is what ever folder is used to store all the mod jsons and script logs etc......
 
 -**Exact name of mission**, this is where you put the name of the mission you are planning to work on, in this case I will put "Expansion.ChernarusPlus"
