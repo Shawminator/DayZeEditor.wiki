@@ -36,4 +36,3 @@ To save time you can ignore copying over any logs.
 Once the files are copied accross we have files to tweak to allow the editor to run.
 [Jump to that section from here.](https://github.com/Shawminator/DayZeEditor/wiki/Tweaking-Vanilla-Files)
 
-# **Exisitng Mission files**
