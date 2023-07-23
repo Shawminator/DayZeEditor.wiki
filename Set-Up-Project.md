@@ -28,7 +28,7 @@ Here we have 3 Options when Setting up a project
 Click Create project and the project will be created with the appropriate older structure, bear in mind that these folders will be empty. 
 You will be prompted to close the editor and set up the mission files and profile before trying to load this new project.
 
-Copy all mission files into the projectfodler/mpmissions/Expansion.ChernarusPlus folder, this is where the project gets the types, economy core, contanimated areas etc... from.
+Copy all mission files into the <project folder>/mpmissions/Expansion.ChernarusPlus folder, this is where the project gets the types, economy core, contanimated areas etc... from.
 
 for ease it best to copy all folders/files from your servers profile folder to the project project folder as well( it will be the SC folder in this case.
 To save time you can ignore copying over any logs.
